@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios'; // Import axios
-import BreedCard from './Components/BreedCard';
+import BreedCard from './components/BreedCard';
 
 function App() {
   const [breeds, setBreeds] = useState([]);
